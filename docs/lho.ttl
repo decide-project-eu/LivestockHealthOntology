@@ -131,8 +131,7 @@ dcterms:isReplacedBy a owl:AnnotationProperty .
     NCIT:IAO_0000412 "https://bioportal.bioontology.org/ontologies/DECIDE?p=summary" ;
     rdfs:comment """SpeciesGroup represents a group of animals belonging to the same species or production category 
     (e.g., Atlantic salmon, broiler chickens, weaned piglets, dairy cattle). 
-    It is used to describe the target population involved in events such as sampling, treatment, or observation.""" ;
-    owl:equivalentClass :Species .
+    It is used to describe the target population involved in events such as sampling, treatment, or observation.""" .
 
 <http://www.purl.org/decide#Veterinarian> a owl:Class ;
     NCIT:IAO_0000412 "https://bioportal.bioontology.org/ontologies/DECIDE?p=summary" ;
@@ -1156,8 +1155,6 @@ Common examples include kilogram (kg), gram (g), and tonne (t)."""@en ;
 :version a owl:AnnotationProperty ;
     rdfs:comment "version of ontology" ;
     rdfs:subPropertyOf rdfs:comment .
-
-owl:equivalentClass a owl:AnnotationProperty .
 
 skos:altLabel a owl:AnnotationProperty .
 
@@ -2537,7 +2534,6 @@ NCIT:NCIT_C25341 a owl:Class ;
     rdfs:comment "Cattle, pig, poultry, and salmon represent distinct species within the animal kingdom commonly raised for agricultural or aquacultural purposes, including meat production."@en,
         "Livestock species classification"@en ;
     rdfs:subClassOf :LivestockHealthOntology ;
-    owl:equivalentClass "http://www.purl.org/decide#SpeciesGroup"@en ;
     skos:altLabel "أنواع"@ar,
         "Art"@de,
         "Spezies"@de,

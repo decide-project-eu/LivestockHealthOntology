@@ -129,14 +129,6 @@ https://bioportal.bioontology.org/ontologies/DECIDE?p=summary</rdfs:seeAlso>
     
 
 
-
-
-    <!-- http://www.w3.org/2002/07/owl#equivalentClass -->
-
-    <owl:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#equivalentClass"/>
-    
-
-
     <!-- http://www.w3.org/2004/02/skos/core#prefLabel -->
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel"/>
@@ -1222,7 +1214,6 @@ It is used to classify samples according to their origin and is essential for in
     <!-- http://www.purl.org/decide#SpeciesGroup -->
 
     <owl:Class rdf:about="http://www.purl.org/decide#SpeciesGroup">
-        <owl:equivalentClass rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Species"/>
         <NCIT:IAO_0000412>https://bioportal.bioontology.org/ontologies/DECIDE?p=summary</NCIT:IAO_0000412>
         <rdfs:comment>SpeciesGroup represents a group of animals belonging to the same species or production category 
     (e.g., Atlantic salmon, broiler chickens, weaned piglets, dairy cattle). 
@@ -1866,7 +1857,6 @@ Pacific salmon</NCIT:IAO_0000118>
         <rdfs:comment xml:lang="en">Cattle, pig, poultry, and salmon represent distinct species within the animal kingdom commonly raised for agricultural or aquacultural purposes, including meat production.</rdfs:comment>
         <rdfs:comment xml:lang="en">Livestock species classification</rdfs:comment>
         <rdfs:label xml:lang="en">Species</rdfs:label>
-        <owl:equivalentClass xml:lang="en">http://www.purl.org/decide#SpeciesGroup</owl:equivalentClass>
         <skos:exactMatch rdf:resource="http://aims.fao.org/aos/agrovoc/c_7280"/>
     </owl:Class>
     
