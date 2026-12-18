@@ -2692,3 +2692,5 @@ Similarly, for poultry, LHO incorporates FarmType along with specific pathogen n
 [] a owl:AllDisjointClasses ;
     owl:members ( :CattleProductionStages :PigProductionStages :PoultryProductionStages ) .
 
+[] a owl:AllDisjointClasses ;
+    owl:members ( :CattleSample :PigSample :PoultrySample :SalmonSample ) .

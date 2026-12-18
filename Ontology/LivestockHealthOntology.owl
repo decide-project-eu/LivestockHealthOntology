@@ -3683,6 +3683,15 @@ By around 3 weeks, they begin nibbling on solid feed alongside milk as they prep
             <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultryProductionStages"/>
         </owl:members>
     </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#CattleSample"/>
+            <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigSample"/>
+            <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
+            <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+        </owl:members>
+    </rdf:Description>
 
     <!-- Added 15 Oct 2026: pathogen groups, Lawsonia intracellularis, sea lice, Salmon species, SKOS mapping properties -->
 
