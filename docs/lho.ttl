@@ -895,7 +895,7 @@ https://bioportal.bioontology.org/ontologies/DECIDE?p=summary""",
     :hasBreed :Meat ;
     :hasCountry :Spain ;
     :hasDate <http://www.purl.org/decide/LiveStockHealthOnto/LHO#01/07/2020> ;
-    :hasPathogen :Mycoplasmahyopneumoniae ;
+    :hasPathogen :Mycoplasma_hyopneumoniae ;
     :hasProvince :Valencia ;
     :hasSampleType :Tissue ;
     rdfs:comment "An individual representing a sample from a Pig and Piglets."@en .
@@ -915,7 +915,7 @@ https://bioportal.bioontology.org/ontologies/DECIDE?p=summary""",
     :hasBreed :Meat ;
     :hasCountry :Spain ;
     :hasDate <http://www.purl.org/decide/LiveStockHealthOnto/LHO#01/07/2020> ;
-    :hasPathogen :Mycoplasmahyopneumoniae ;
+    :hasPathogen :Mycoplasma_hyopneumoniae ;
     :hasProvince :Valencia ;
     :hasSampleType :Tissue ;
     rdfs:comment "An individual representing a sample from a Pig and Piglets."@en .
@@ -2100,7 +2100,7 @@ By around 3 weeks, they begin nibbling on solid feed alongside milk as they prep
         "mortalitet"@sv ;
     skos:exactMatch <http://aims.fao.org/aos/agrovoc/c_4945> .
 
-:Mycoplasmahyopneumoniae a <http://aims.fao.org/aos/agrovoc/c_27245>,
+:Mycoplasma_hyopneumoniae a <http://aims.fao.org/aos/agrovoc/c_27245>,
         <http://www.purl.org/decide#Pathogen>,
         owl:NamedIndividual ;
     rdfs:label "Mycoplasma hyopneumoniae"@en ;

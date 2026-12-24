@@ -3183,7 +3183,7 @@ By around 3 weeks, they begin nibbling on solid feed alongside milk as they prep
         <hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
         <hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Spain"/>
         <hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#01/07/2020"/>
-        <hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasmahyopneumoniae"/>
+        <hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae"/>
         <hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Valencia"/>
         <hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue"/>
         <rdfs:comment xml:lang="en">An individual representing a sample from a Pig and Piglets.</rdfs:comment>
@@ -3213,7 +3213,7 @@ By around 3 weeks, they begin nibbling on solid feed alongside milk as they prep
         <hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
         <hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Spain"/>
         <hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#01/07/2020"/>
-        <hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasmahyopneumoniae"/>
+        <hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae"/>
         <hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Valencia"/>
         <hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue"/>
         <rdfs:comment xml:lang="en">An individual representing a sample from a Pig and Piglets.</rdfs:comment>
@@ -3304,9 +3304,9 @@ By around 3 weeks, they begin nibbling on solid feed alongside milk as they prep
     
 
 
-    <!-- http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasmahyopneumoniae -->
+    <!-- http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae -->
 
-    <owl:NamedIndividual rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasmahyopneumoniae">
+    <owl:NamedIndividual rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae">
         <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
         <affectsSpecies rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Pig"/>
         <rdfs:comment xml:lang="en">An individual representing Pig pathogen.</rdfs:comment>
@@ -4444,7 +4444,7 @@ By around 3 weeks, they begin nibbling on solid feed alongside milk as they prep
         <skos:altLabel xml:lang="de">Mortalität</skos:altLabel>
         <skos:altLabel xml:lang="de">Todesrate</skos:altLabel>
     </rdf:Description>
-    <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasmahyopneumoniae">
+    <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae">
         <skos:altLabel xml:lang="en">M. hyopneumoniae</skos:altLabel>
         <skos:altLabel xml:lang="ar">Mycoplasma hyopneumoniae</skos:altLabel>
         <skos:altLabel xml:lang="ar">مفطورة رئوية خنزيرية</skos:altLabel>
