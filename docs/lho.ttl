@@ -1420,7 +1420,7 @@ It is used to describe the time span from the beginning to the end of a defined 
     skos:altLabel "breeder birds"@en .
 
 :Breeding a owl:Class ;
-    rdfs:comment "Pid production Breeding stage in pigs involves reproductive activities where a sow (mature female), boar (male pig), and gilt (young female yet to farrow but ready to breed) participate in the mating process." ;
+    rdfs:comment "Breeding stage in pigs involves reproductive activities where a sow (mature female), boar (male pig), and gilt (young female yet to farrow but ready to breed) participate in the mating process." ;
     rdfs:subClassOf :PigProductionStages ;
     skos:altLabel "breeding stage"@en .
 
@@ -1602,7 +1602,7 @@ It is used to describe the time span from the beginning to the end of a defined 
 :Finishing a :PigProductionStages,
         owl:Class,
         owl:NamedIndividual ;
-    rdfs:comment "Finishing stage in pigs is the final growth phase, typically from 10 to 25 weeks of age, where pigs grow from about 20–25 kg to 100–110+ kg before market." ;
+    rdfs:comment "Finishing stage in pigs is the final growth phase, from above 70 days of age, where pigs grow from 20 kg to the commercial slaughter weight (up to 120 kg)." ;
     rdfs:subClassOf :PigProductionStages ;
     skos:altLabel "تسمين"@ar,
         "Ausmast"@de,
@@ -1885,7 +1885,7 @@ It is used to describe the time span from the beginning to the end of a defined 
     rdfs:comment "An individual representing different Province."@en .
 
 :Nursery a owl:Class ;
-    rdfs:comment "Nursery stage is the post-weaning phase (4–10 weeks) where piglets are housed separately, given special feed, and undergo rapid growth, socialization, and health care." ;
+    rdfs:comment "Nursery stage is the post-weaning phase (29–70 days of age, above 6 to below 20 kg) where piglets are housed separately, given special feed, and undergo rapid growth, socialization, and health care." ;
     rdfs:subClassOf :PigProductionStages ;
     skos:altLabel "nursery stage"@en .
 
@@ -1937,7 +1937,7 @@ It is used to describe the time span from the beginning to the end of a defined 
     rdfs:comment "An individual representing different Local Authorities in UK."@en .
 
 :Suckling a owl:Class ;
-    rdfs:comment """Suckling stage begins at birth and lasts for about 21–28 days (3–4 weeks), during which piglets nurse from the sow.
+    rdfs:comment """Suckling stage begins at birth and lasts until 20 days of age (0–4 kg), during which piglets nurse from the sow.
 They are born small (2–3 pounds), blind, and hairless but quickly develop eyesight, teeth, and mobility.
 By around 3 weeks, they begin nibbling on solid feed alongside milk as they prepare for weaning.""" ;
     rdfs:subClassOf :PigProductionStages ;
@@ -1960,7 +1960,7 @@ By around 3 weeks, they begin nibbling on solid feed alongside milk as they prep
 :Weaning a :PigProductionStages,
         owl:Class,
         owl:NamedIndividual ;
-    rdfs:comment "Weaning stage (4–8 weeks) is when piglets are separated from the sow and transition fully to solid food, ending milk consumption." ;
+    rdfs:comment "Weaning stage (21–28 days of age, above 4 to 6 kg) is when piglets are separated from the sow and transition fully to solid food, ending milk consumption." ;
     rdfs:subClassOf :PigProductionStages ;
     skos:altLabel "فطام"@ar,
         "Absetzen"@de,

@@ -1338,7 +1338,7 @@ It is used to classify samples according to their origin and is essential for in
 
     <owl:Class rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Breeding">
         <rdfs:subClassOf rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigProductionStages"/>
-        <rdfs:comment>Pid production Breeding stage in pigs involves reproductive activities where a sow (mature female), boar (male pig), and gilt (young female yet to farrow but ready to breed) participate in the mating process.</rdfs:comment>
+        <rdfs:comment>Breeding stage in pigs involves reproductive activities where a sow (mature female), boar (male pig), and gilt (young female yet to farrow but ready to breed) participate in the mating process.</rdfs:comment>
     </owl:Class>
     
 
@@ -1734,7 +1734,7 @@ Similarly, for poultry, LHO incorporates FarmType along with specific pathogen n
 
     <owl:Class rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Nursery">
         <rdfs:subClassOf rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigProductionStages"/>
-        <rdfs:comment>Nursery stage is the post-weaning phase (4–10 weeks) where piglets are housed separately, given special feed, and undergo rapid growth, socialization, and health care.</rdfs:comment>
+        <rdfs:comment>Nursery stage is the post-weaning phase (29–70 days of age, above 6 to below 20 kg) where piglets are housed separately, given special feed, and undergo rapid growth, socialization, and health care.</rdfs:comment>
     </owl:Class>
     
 
@@ -1866,7 +1866,7 @@ Pacific salmon</NCIT:IAO_0000118>
 
     <owl:Class rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Suckling">
         <rdfs:subClassOf rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigProductionStages"/>
-        <rdfs:comment>Suckling stage begins at birth and lasts for about 21–28 days (3–4 weeks), during which piglets nurse from the sow.
+        <rdfs:comment>Suckling stage begins at birth and lasts until 20 days of age (0–4 kg), during which piglets nurse from the sow.
 They are born small (2–3 pounds), blind, and hairless but quickly develop eyesight, teeth, and mobility.
 By around 3 weeks, they begin nibbling on solid feed alongside milk as they prepare for weaning.</rdfs:comment>
         <skos:closeMatch rdf:resource="http://aims.fao.org/aos/agrovoc/c_7493"/>
@@ -3626,13 +3626,13 @@ By around 3 weeks, they begin nibbling on solid feed alongside milk as they prep
         <rdfs:comment>Dairy breed refers to a type of livestock, for example cows, that is specifically raised for milk production</rdfs:comment>
     </rdf:Description>
     <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Finishing">
-        <rdfs:comment>Finishing stage in pigs is the final growth phase, typically from 10 to 25 weeks of age, where pigs grow from about 20–25 kg to 100–110+ kg before market.</rdfs:comment>
+        <rdfs:comment>Finishing stage in pigs is the final growth phase, from above 70 days of age, where pigs grow from 20 kg to the commercial slaughter weight (up to 120 kg).</rdfs:comment>
     </rdf:Description>
     <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue">
         <rdfs:comment xml:lang="en">A tissue sample is a specimen composed of cells derived from an organism&apos;s body, collected for diagnostic or research purposes to study cellular structures, functions, or identify potential abnormalities.</rdfs:comment>
     </rdf:Description>
     <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Weaning">
-        <rdfs:comment>Weaning stage (4–8 weeks) is when piglets are separated from the sow and transition fully to solid food, ending milk consumption.</rdfs:comment>
+        <rdfs:comment>Weaning stage (21–28 days of age, above 4 to 6 kg) is when piglets are separated from the sow and transition fully to solid food, ending milk consumption.</rdfs:comment>
     </rdf:Description>
     
 
